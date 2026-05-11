@@ -55,6 +55,9 @@
 # Ingrese N: 5
 # La suma es: 15
 
+import time, os
+os.system("cls, clear")
+
 numero = 0
 opcion = 0
 try:
@@ -74,6 +77,15 @@ try:
                         print(x)
                     opcion = - 2
             elif opcion == 3:
-                
+                for a in range (1,11):
+                    multi = a * numero
+                    print(f"{numero} x {a} = {multi}")
+                    opcion = -3
+            elif opcion == 4:
+                print("Saliendo...")
+                time.sleep(3)
+                break
+            else:
+                print("Opcion debe ser del 1 al 4")
 except:
     print("Valor debe ser numérico")
